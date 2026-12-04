@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "dg7",
+ "files": {
+  "DG7_VERIFICATION_RESULTS.json": "fee16f78eda4dc0824d03b0079f3eff6ee6eff16f3982f61fc486d4fd3d6701c",
+  "DG7_ROWS.json": "a18b687250d467cfbb5f70e1c73b397e68d81bcb864bbcd953a2fa040f81f7c1",
+  "DG7_PREREGISTRATION.json": "3edcd4e2befe2492936699c8b3051e6c87c243544ce0eed0bc4799652abbc907",
+  "DG7_PILOT_RUN_REPORT.json": "3d42fa2e21308cedf5e3fd09073f3f306201812700ca2ad0175a1d6a4a119bbd",
+  "DG7_PILOT_ROWS.json": "1207853d7b2b921c30874c133800a56439e9dfdd9ac3e45ce690b000760cd98a",
+  "SALTS.commitment.json": "626251f5c399cd2d1d3ec07ad2cd3df3558a9bc1882ffdd4ee9e23f6e94a80dc",
+  "SALTS.revealed.json": "1504b808486db4a6aeb42c39e91a0b9e1cffb16e4b7a886a82e519ba5ccff57e",
+  "DG7_TAMPER_RESULTS.json": "555347ad6ef197b1fcd5014e371a9da2d5a46f033ae1f842f120e07c7d064090",
+  "DG7_ENGINE_FREEZE.json": "d852d5cbf10899a5a4aa2b066c13f028cec334b593397e1a523248fa0def99f8",
+  "DG7_RUN_REPORT.json": "50cea5155dc822692e1cbdc8298a4cd5fa86c78708131777f83a479f09456a69",
+  "SALTS.private.json": "1504b808486db4a6aeb42c39e91a0b9e1cffb16e4b7a886a82e519ba5ccff57e",
+  "DG7_PUBLIC_CHECK.json": "4f1885c557e354b2d06320318eca1489b21a7015590ee08f9cfbf238a9e1dbcf",
+  "bundle/verify_dg7_offline.py": "8c9931d37a75ea085fee4ae8f12488bdfda7d77d5b14106d0d3c157706504479",
+  "bundle/DG7_ROWS.json": "a18b687250d467cfbb5f70e1c73b397e68d81bcb864bbcd953a2fa040f81f7c1",
+  "bundle/LIMITATIONS.md": "7f3e8ff67940504fd3b82ad7bb328a3c361ebaa98f2ed22449ae25a518e5761d",
+  "bundle/DG7_PREREGISTRATION.json": "3edcd4e2befe2492936699c8b3051e6c87c243544ce0eed0bc4799652abbc907",
+  "bundle/VERIFICATION_RESULTS.json": "fee16f78eda4dc0824d03b0079f3eff6ee6eff16f3982f61fc486d4fd3d6701c",
+  "bundle/MANIFEST.json": "2f3f16457b2f793365bb5cd636315b2659f52edfe5af9ebf8571b82b7fc85757",
+  "bundle/SALTS.revealed.json": "1504b808486db4a6aeb42c39e91a0b9e1cffb16e4b7a886a82e519ba5ccff57e",
+  "bundle/DG7_ENGINE_FREEZE.json": "d852d5cbf10899a5a4aa2b066c13f028cec334b593397e1a523248fa0def99f8",
+  "bundle/DG7_RUN_REPORT.json": "50cea5155dc822692e1cbdc8298a4cd5fa86c78708131777f83a479f09456a69",
+  "bundle/MERKLE_ROOT.txt": "b01a1177ae2514c16cef087efd3240c1262f284f8aed671c2f3736b14596afe0",
+  "bundle/REPORT.md": "d9787b5ecf02c41909f425e8df1cff96b8cb736b9d14bf185058a84c194473ea"
+ },
+ "count": 23
+}
